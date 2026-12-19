@@ -4,6 +4,8 @@
 
 # Olá, eu sou o Henrique 👋
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&height=40&lines=T%C3%A9cnico+em+Inform%C3%A1tica+pelo+Cotemig;Dev+apaixonado+por+tecnologia+%26+RPG+%F0%9F%8E%B2" alt="Técnico em Informática pelo Cotemig e dev apaixonado por tecnologia e RPG">
+
 **Estudante de Engenharia de Software na PUC Minas, em Belo Horizonte.**<br>
 Construo aplicações web, APIs, automações e, sempre que dá, alguma coisa com cara de RPG. 🎲
 
@@ -108,3 +110,7 @@ Construo aplicações web, APIs, automações e, sempre que dá, alguma coisa co
 <div align="center">
 <sub>Fora do código: D&D, jogos, mangás e manhwas. Quer trocar uma ideia ou criar algo junto? <a href="https://www.linkedin.com/in/henriquesdesouzas/">Me chama no LinkedIn</a>.</sub>
 </div>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=1F6FEB&text=Valeu!&fontColor=ffffff&fontSize=34&animation=fadeIn" alt="Valeu!" width="100%">
