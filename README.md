@@ -36,12 +36,21 @@ Construo aplicações web, APIs, automações e, sempre que dá, alguma coisa co
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/henriquessouzas/retoma-second-brain"><img src="img/projetos/retoma-second-brain.png" alt="Resposta do Retoma ao retomar um projeto" width="100%"></a>
+<h3>Retoma Second Brain</h3>
+<p>Servidor MCP que guarda contexto e decisões: pare em uma IA e retome em outra.</p>
+<p><sub><b>TypeScript · MCP · Cloudflare Workers</b></sub></p>
+<p><a href="https://github.com/henriquessouzas/retoma-second-brain">Código</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/henriquessouzas/aluguel-de-carros"><img src="img/projetos/aluguel-de-carros.png" alt="Tela do projeto Aluguel de Carros" width="100%"></a>
 <h3>Aluguel de Carros</h3>
 <p>Pedidos de aluguel com análise de crédito, contratos e perfis de acesso.</p>
 <p><sub><b>Spring Boot · React · PostgreSQL</b></sub></p>
 <p><a href="https://github.com/henriquessouzas/aluguel-de-carros">Código</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/henriquessouzas/pokedex"><img src="img/projetos/pokedex.png" alt="Tela do projeto Pokédex" width="100%"></a>
 <h3>Pokédex</h3>
@@ -49,21 +58,12 @@ Construo aplicações web, APIs, automações e, sempre que dá, alguma coisa co
 <p><sub><b>React · Vite</b></sub></p>
 <p><a href="https://github.com/henriquessouzas/pokedex">Código</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/henriquessouzas/space-ninja"><img src="img/projetos/space-ninja.png" alt="Tela do projeto SpaceNinja" width="100%"></a>
 <h3>SpaceNinja</h3>
 <p>Jogo de nave solo, competitivo ou cooperativo no mesmo teclado.</p>
 <p><sub><b>Python · Pygame</b></sub></p>
 <p><a href="https://github.com/henriquessouzas/space-ninja">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/henriquessouzas/candidatos-tse"><img src="img/projetos/candidatos-tse.png" alt="Tela do projeto Candidatos TSE" width="100%"></a>
-<h3>Candidatos TSE</h3>
-<p>Consulta dos candidatos de MG em 2026 com os dados abertos do TSE.</p>
-<p><sub><b>Java · Spring Boot · Thymeleaf</b></sub></p>
-<p><a href="https://github.com/henriquessouzas/candidatos-tse">Código</a></p>
 </td>
 </tr>
 </table>
@@ -74,7 +74,7 @@ Construo aplicações web, APIs, automações e, sempre que dá, alguma coisa co
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| [retoma](https://github.com/henriquessouzas/retoma) | Memória por MCP para parar um trabalho em uma IA e retomar em outra. Em desenvolvimento | MCP |
+| [candidatos-tse](https://github.com/henriquessouzas/candidatos-tse) | Consulta dos candidatos de MG em 2026 com os dados do TSE | Java, Spring Boot |
 | [login-spring-boot](https://github.com/henriquessouzas/login-spring-boot) | Login, cadastro e recuperação de senha por e-mail | Java, Spring Boot |
 | [api-clima](https://github.com/henriquessouzas/api-clima) | API REST com o clima de Belo Horizonte | Java, Spring Boot |
 | [votacao-a-fazenda](https://github.com/henriquessouzas/votacao-a-fazenda) | Votação com parcial e percentuais | React, Vite |
